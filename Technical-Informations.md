@@ -9,5 +9,5 @@ The user will be asked to select a server.
 
 Finally, the app will retrieve the packs.json and welcome.json file from the selected server.
 
-![image](https://user-images.githubusercontent.com/30233189/226107007-173fb651-abed-4201-a89a-2288fcc5f58f.png)
+![image](https://user-images.githubusercontent.com/30233189/226107090-ad74c1fa-ff57-457d-925b-7d6d13bee201.png)
 
