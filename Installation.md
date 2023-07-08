@@ -1,3 +1,5 @@
+<img src="https://github.com/AlexisL61/JackboxUtility/assets/30233189/cdfeb562-372c-4996-8dd3-1559625d9d13" style="width:50%" />
+
 # Download
 
 You can download JackboxUtility following these links :
