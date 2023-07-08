@@ -1,3 +1,6 @@
 # Jackbox Utility Wiki
 
-Bienvenue sur le wiki de Jackbox Utility.
+Welcome to the wiki !
+
+- [Installing the app](https://github.com/AlexisL61/JackboxUtility/wiki/Installation)
+- [Technical informations](https://github.com/AlexisL61/JackboxUtility/wiki/Technical-Informations)
