@@ -45,6 +45,7 @@ First, check if your bug is not already in the issues (https://github.com/Alexis
 # Steam grids
 
 You can find Steam grids in case you want to add the app to your Steam library :
-[JackboxUtilityCharactersGrid.zip](https://github.com/AlexisL61/JackboxUtility/files/11990898/JackboxUtilityCharactersGrid.zip)
-[JackboxUtilityBannersGrid.zip](https://github.com/AlexisL61/JackboxUtility/files/11990902/JackboxUtilityBannersGrid.zip)
+
+- [JackboxUtilityCharactersGrid.zip](https://github.com/AlexisL61/JackboxUtility/files/11990898/JackboxUtilityCharactersGrid.zip)
+- [JackboxUtilityBannersGrid.zip](https://github.com/AlexisL61/JackboxUtility/files/11990902/JackboxUtilityBannersGrid.zip)
 
