@@ -26,17 +26,18 @@ Yes! It includes all the games you have installed from that pack.
 
 ## Does it include non-Jackbox games?
 
+Yes! We included some non-Jackbox games which were popular requests to add in other launchers. These are: Use Your Words, What The Dub?! and RiffTrax: The Game. These three are included for being the most popular and the ones that fit perfectly with the rest. We can add more games if necessary.
 
-## Does this work on steam deck?
+## Does this work with steam deck?
 
-Yes! This program was tested succesfully in Steam Deck. Although some features are only compatible with Windows for now (videos in the game tabs and a custom icon for the program.)
+Yes! This program was tested successfully on Steam Deck. Although some features are only compatible with Windows for now (videos in the game tabs and a custom icon for the program.)
 
-## I want to suggest a feature, how do I do?
+## Can I suggest something for the app?
 
-Some features are already planned (like Macos support, controller support and control the utility wih your phone). You can find these planned features in here https://github.com/AlexisL61/JackboxUtility/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement 
+Some features are already planned (like Macos support, controller support and controlling the utility with your phone). You can find these planned features in here https://github.com/AlexisL61/JackboxUtility/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement 
 
 If the feature you want is not on this link, you can suggest it on the discord server or in the ideas discussion (https://github.com/AlexisL61/JackboxUtility/discussions/categories/ideas)
 
-## I found a bug, how do I report it ?
+## I found a bug, how do I report it?
 
 First, check if your bug is not already in the issues (https://github.com/AlexisL61/JackboxUtility/issues). If not, you can add it or report it on our discord server.
