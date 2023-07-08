@@ -41,3 +41,10 @@ If the feature you want is not on this link, you can suggest it on the Discord s
 ## I found a bug, how do I report it?
 
 First, check if your bug is not already in the issues (https://github.com/AlexisL61/JackboxUtility/issues). If not, you can add it or report it on our Discord server.
+
+# Steam grids
+
+You can find Steam grids in case you want to add the app to your Steam library :
+[JackboxUtilityCharactersGrid.zip](https://github.com/AlexisL61/JackboxUtility/files/11990898/JackboxUtilityCharactersGrid.zip)
+[JackboxUtilityBannersGrid.zip](https://github.com/AlexisL61/JackboxUtility/files/11990902/JackboxUtilityBannersGrid.zip)
+
