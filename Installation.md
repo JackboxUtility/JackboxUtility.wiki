@@ -60,11 +60,19 @@ First, check if your bug is not already in the issues (https://github.com/Alexis
 
 # Steam grids
 
-You can find Steam grids in case you want to add the app to your Steam library :
+You can find Steam grids in case you want to add the app to your Steam library:
 
 - [JackboxUtilityCharactersGrid.zip](https://github.com/AlexisL61/JackboxUtility/files/11990898/JackboxUtilityCharactersGrid.zip)
 - [JackboxUtilityBannersGrid.zip](https://github.com/AlexisL61/JackboxUtility/files/11990902/JackboxUtilityBannersGrid.zip)
 
 # Discord server
 
-Join us on Discord : https://discord.gg/cYdJkZwCk3
+Join us on Discord: https://discord.gg/cYdJkZwCk3
+
+# Collaborators
+
+You can find a list of the people who help on the app on the [readme](https://github.com/AlexisL61/JackboxUtility/tree/dev#contributors).
+
+# Donate
+
+Want to support the development of the app? You can donate using this link https://github.com/sponsors/AlexisL61 
