@@ -2,7 +2,7 @@
 
 # Download
 
-You can download JackboxUtility following these links :
+You can download JackboxUtility following these links:
 - [Windows](https://github.com/AlexisL61/JackboxUtilityUpdater/releases/latest/download/JackboxUtility_Windows.zip)
 - [Linux](https://github.com/AlexisL61/JackboxUtilityUpdater/releases/latest/download/JackboxUtility_Linux.zip)
 
