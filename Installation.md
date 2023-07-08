@@ -10,6 +10,22 @@ Macos is coming soon.
 
 A website is also coming soon for the app.
 
+# Features
+
+- Launch the games directly, skipping the intros and menus entirely
+- Search the games using different tags
+- Set ratings to your favorite games, from 1-5 stars
+- Filter the games in many ways, like by number of players, family friendly, moderation and many more!
+- All the game tabs are packed with all the info you need
+- Sort the game list in many ways
+- Hide games you don't want to see in the launcher
+- Don't know what to play? Hit the Random tab!
+- And many more!
+
+![image](https://github.com/AlexisL61/JackboxUtility/assets/30233189/58455221-05b0-4ba4-befd-61b912d19cb3)
+![image](https://github.com/AlexisL61/JackboxUtility/assets/30233189/19131746-6a38-4b0d-8a82-6a6ed22cd705)
+
+
 # Q/A
 
 ## Do I need to own the games?
