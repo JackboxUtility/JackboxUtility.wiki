@@ -65,3 +65,6 @@ You can find Steam grids in case you want to add the app to your Steam library :
 - [JackboxUtilityCharactersGrid.zip](https://github.com/AlexisL61/JackboxUtility/files/11990898/JackboxUtilityCharactersGrid.zip)
 - [JackboxUtilityBannersGrid.zip](https://github.com/AlexisL61/JackboxUtility/files/11990902/JackboxUtilityBannersGrid.zip)
 
+# Discord server
+
+Join us on Discord : https://discord.gg/cYdJkZwCk3
