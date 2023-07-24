@@ -9,7 +9,7 @@ For the moment, there is 1 type of data that is sent:
 
 ## Selected server data
 
-This type of data every time you open the app. It helps us to know how many active users are using the app (and how many users are active on each server).
+This type of data is sent every time you open the app. It helps us to know how many active users are using the app (and how many users are active on each server).
 
 ### Data sent
 
