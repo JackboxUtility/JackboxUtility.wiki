@@ -4,7 +4,7 @@ On this page, we will explain what data are sent and how we use it.
 
 # Data sent
 
-For the moment, there is 1 type of data that is sent : 
+For the moment, there is 1 type of data that is sent: 
 - Selected server data
 
 ## Selected server data
