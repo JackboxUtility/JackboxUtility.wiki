@@ -1,6 +1,6 @@
 In 1.3.2 we are adding a way for you to share anonymous data to help the app. This option is activated by default and can be disabled in the settings.
 
-On this page, we will explain what data are sent and how we use it.
+On this page, we will explain what data is sent and how we use it.
 
 # Data sent
 
@@ -9,7 +9,7 @@ For the moment, there is 1 type of data that is sent:
 
 ## Selected server data
 
-This type of data every time you open the app.
+This type of data every time you open the app. It helps us to know how many active users are using the app (and how many users are active on each server).
 
 ### Data sent
 
